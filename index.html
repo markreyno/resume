@@ -20,8 +20,10 @@ a:focus-visible { outline: 2px solid #18334d; outline-offset: 3px; }
 .bullet::before { content: '\2022'; position: absolute; left: -13px; }
 @media (max-width: 600px) { body { padding: 24px 16px; } h1 { font-size: 26px; } }
 @page { size: letter; margin: 0.4in; }
+.download { text-align: center; font-size: 14px; margin-top: 8px; }
 @media print {
-body { padding: 0; font-size: 9.5pt; line-height: 1.17; }
+.download { display: none; }
+body { padding: 0; font-size: 9.4pt; line-height: 1.17; }
 main { max-width: none; }
 h1 { font-size: 19pt; margin-bottom: 4px; }
 .contact { font-size: 8.5pt; }
@@ -37,41 +39,50 @@ a { color: inherit; text-decoration: none; }
 <h1>MARK REYNO</h1>
 <p class="contact">Bellevue, WA | 360-627-0282 | <a href="mailto:mark.reyno@bellevuecollege.edu">mark.reyno@bellevuecollege.edu</a></p>
 <p class="contact"><a href="https://linkedin.com/in/mark-reyno">linkedin.com/in/mark-reyno</a> | <a href="https://github.com/markreyno">github.com/markreyno</a> | <a href="https://markreyno.com">markreyno.com</a></p>
+<p class="download"><a href="Mark_Reyno_Resume.pdf" download>Download PDF</a></p>
 <h2>EDUCATION</h2>
 <p><b>Bellevue College</b> - Bachelor's in Software Development, AI Concentration</p>
 <p>Expected graduation: December 2027</p>
-<p><b>Relevant coursework:</b> Machine Learning, Statistical Analysis, Natural Language Processing, Computer Vision, Database Theory and SQL Programming, Linux</p>
+<p>Relevant coursework: Machine Learning, Statistical Analysis, Natural Language Processing, Computer Vision, Database Theory and SQL Programming, Linux</p>
+<h2>CERTIFICATIONS</h2>
+<p><b>AWS Certified Cloud Practitioner</b> | November 2026</p>
+<p><b>In progress:</b> AWS Certified Solutions Architect - Associate; AWS Certified Machine Learning Engineer - Associate</p>
 <h2>TECHNICAL SKILLS</h2>
 <p><b>Primary language:</b> Python</p>
 <p><b>Working familiarity:</b> pandas, NumPy, scikit-learn, SciPy, PyTorch, OpenCV, FastAPI</p>
 <p><b>AI/ML fundamentals:</b> Sentiment analysis, image classification, text encoding and decoding</p>
 <p><b>AWS guided labs:</b> EC2, S3, RDS, Route 53, VPC, IAM policies, security groups</p>
-<p><b>Tools:</b> Git/GitHub, Tailscale | <b>AI-assisted development:</b> Agent tools, reusable prompts, manual validation</p>
+<p><b>Systems:</b> Ubuntu Linux setup and administration, Docker containers, basic IP addressing and subnetting</p>
+<p><b>Tools:</b> Git/GitHub, Tailscale | <b>AI-assisted development:</b> Agent tools, skill creation, manual validation</p>
 <h2>EXPERIENCE</h2>
-<p><b>Schwalbe North America - Warehouse Worker</b> | 2023-Present</p>
-<p><i>Self-initiated Internal Tools Development | September 2026-Present</i></p>
+<p><b>Schwalbe North America</b> - Warehouse Worker | 2023-Present</p>
+<p><i>Self-initiated Internal Tools Development</i> | September 2026-Present</p>
 <p class="bullet">Built an Electron application for Windows with photo-transfer and label-printing features used by coworkers and management.</p>
 <p class="bullet">Enabled freight-photo uploads from a phone browser through Tailscale; automatically saved images to the appropriate folders, replacing an email-and-download process limited to five images per message.</p>
 <p class="bullet">Created custom label formats and a recurring task scheduler to simplify warehouse workflows.</p>
 <p class="bullet">Integrated GitHub Releases with in-app update notifications and user-initiated installation; tested changes on a personal desktop and phone before releasing workplace updates.</p>
-<p><b>Cascade Judo Academy - Volunteer Web Developer</b> | September-October 2026</p>
+<p><b>Cascade Judo Academy</b> - Volunteer Web Developer | September-October 2026</p>
 <p class="bullet">Improved and deployed prospect registration and membership workflows, including booking notifications and admin alerts for payment, waiver completion, and other membership requirements.</p>
 <p class="bullet">Consolidated sign-in and sign-up into one page and refined the account-access interface.</p>
 <p class="bullet">Collaborated with the head coach to implement features using Lovable's AI development tools; manually tested workflows and reviewed changes before deployment.</p>
 <h2>PROJECTS</h2>
+<p><b>Linux and Docker Home Lab</b> | 2026</p>
+<p><i>Ubuntu, Docker, Tailscale, Gitea, Nextcloud, Jellyfin</i></p>
+<p class="bullet">Installed and configured an <b>Ubuntu Linux</b> server, including <b>user accounts</b>, <b>packages</b>, and <b>system services</b>.</p>
+<p class="bullet">Deployed self-hosted services in <b>Docker</b> containers: <b>Gitea</b> for Git hosting, <b>Nextcloud</b> for file storage and sync, and <b>Jellyfin</b> for media streaming.</p>
+<p class="bullet">Set up <b>Tailscale</b> for secure remote access to the server and applied <b>IP addressing</b> fundamentals to configure and troubleshoot connectivity between hosts and containers.</p>
 <p><b>AgentDocs - AI-Assisted Document Editor</b> | June-August 2026</p>
 <p><i>TypeScript, React, TipTap, Electron</i> | <a href="https://github.com/markreyno/agentdocs">GitHub</a> | <a href="https://agentdocs.pro">Demo</a></p>
-<p class="bullet">Led research, design, and AI-assisted implementation of a document editor integrating local models and cloud model APIs with user-provided API keys.</p>
-<p class="bullet">Designed tools that allow an AI agent to read document content and make targeted edits at the word and paragraph level.</p>
-<p class="bullet">Created user-defined slash commands that apply reusable editing instructions, such as changing a passage's tone.</p>
-<p class="bullet">Validated editing workflows through manual testing and AI-agent-executed test cases, reviewing results to identify issues.</p>
+<p class="bullet">Led research, design, and AI-assisted implementation of a document editor integrating <b>local models</b> and <b>cloud model APIs</b> with user-provided API keys.</p>
+<p class="bullet">Designed tools that allow an <b>AI agent</b> to read document content and make targeted edits at the word and paragraph level.</p>
+<p class="bullet">Created user-defined <b>slash commands</b> that apply reusable editing instructions, such as changing a passage's tone.</p>
+<p class="bullet">Validated editing workflows through <b>manual testing</b> and <b>AI-agent-executed test cases</b>, reviewing results to identify issues.</p>
 <p><b>Brick Breaker - Team Course Project</b></p>
 <p><i>Python, pygame, Git/GitHub</i> | <a href="https://github.com/CloudZero2049/AI410-Final">GitHub</a></p>
-<p class="bullet">Collaborated with three teammates on a playable game, contributing to the core gameplay workflow through AI-assisted development.</p>
-<p class="bullet">Used Git/GitHub to contribute code and reviewed teammates' changes to understand added functionality.</p>
-<h2>ADDITIONAL TRAINING</h2>
-<p><b>AWS:</b> Completed Cloud Practitioner exam preparation; Solutions Architect - Associate exam preparation in progress.</p>
+<p class="bullet">Collaborated with three teammates on a playable game, contributing to the core gameplay workflow through <b>AI-assisted development</b>.</p>
+<p class="bullet">Used <b>Git/GitHub</b> to contribute code and reviewed teammates' changes to understand added functionality.</p>
 </main>
 </body>
 </html>
+
 
